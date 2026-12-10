@@ -103,9 +103,20 @@
     .skill-card .num { color: var(--teal); font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
     .skill-card h3 { margin: 8px 0 7px; font-size: 1.08rem; }
     .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; text-align: left; }
-    .expertise-connection { margin-top: 17px; padding: 15px 19px; border-left: 3px solid var(--teal); background: #f2f8f7; border-radius: 0 11px 11px 0; }
-    .expertise-connection strong { color: var(--ink); display: block; font-size: .91rem; margin-bottom: 4px; }
-    .expertise-connection p { color: var(--muted); font-size: .92rem; line-height: 1.55; margin: 0; }
+    .expertise-connection {
+      display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 1.5fr);
+      gap: 30px; align-items: start; margin-top: 24px; padding: 30px 34px;
+      background: linear-gradient(120deg, var(--navy), var(--navy-2));
+      border: 1px solid rgba(16, 29, 45, .15); border-radius: 16px;
+      box-shadow: 0 16px 38px rgba(20, 39, 56, .11);
+      position: relative; overflow: hidden;
+    }
+    .expertise-connection::before { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 4px; background: #49bdb7; }
+    .connection-kicker { display: block; color: #80dcd5; text-transform: uppercase; font-size: .72rem; letter-spacing: .12em; font-weight: 800; }
+    .expertise-connection h3 { color: #fff; font-size: clamp(1.3rem, 1.9vw, 1.65rem); line-height: 1.28; letter-spacing: -.018em; margin: 11px 0 0; }
+    .connection-content p { color: #dfebef; font-size: .96rem; line-height: 1.7; margin: 0; text-align: justify; text-justify: inter-word; hyphens: auto; }
+    .connection-focus { display: flex; flex-wrap: wrap; gap: 10px 17px; margin-top: 19px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, .16); }
+    .connection-focus span { color: #bfe3e2; font-size: .8rem; font-weight: 650; }
     .projects { background: #edf2f3; }
     .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .project { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 25px; display: flex; flex-direction: column; min-height: 100%; box-shadow: 0 10px 30px rgba(20,39,56,.045); }
@@ -203,6 +214,8 @@
       .focus { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
+      .expertise-connection { grid-template-columns: 1fr; padding: 24px 22px; gap: 15px; }
+      .connection-content p { text-align: left; hyphens: none; }
       .wrap { width: min(100% - 32px, var(--max)); }
       .nav { min-height: 62px; }
       .navlinks { gap: 13px; overflow-x: auto; }
@@ -318,9 +331,19 @@
           <article class="skill-card"><div class="num">01</div><h3>Public &amp; International Affairs</h3><p>In public-sector roles, I coordinated strategic planning, institutional reporting, stakeholder engagement, and follow-up on government priorities across multiple areas. My work also covered foreign policy, international cooperation, government and legislative liaison, performance monitoring, accountability, audit follow-up, and geopolitical analysis, including national security-related coordination. Corporate communication training and an applied strategic communication framework complement this experience through audience-focused messaging, reporting workflows, and concepts of corporate identity and reputation.</p></article>
           <article class="skill-card"><div class="num">02</div><h3>Business Analysis</h3><p>In academic and portfolio projects, I have applied stakeholder analysis, requirements prioritization and traceability, process modeling, communication planning, and risk assessment. Deliverables include stakeholder registers, requirements matrices, risk registers, flowcharts, and UML diagrams developed using Excel and Lucidchart. This work builds on training in elicitation, user stories, use cases, solution evaluation, agile workflows, Jira, and Confluence. SQL, Python, and Tableau support related data analysis, KPI evaluation, and evidence-based recommendations.</p></article>
         </div>
-        <div class="expertise-connection">
-          <strong>How I can support organizations and consulting teams</strong>
-          <p>I can support organizations and consulting teams in coordinating complex initiatives, aligning stakeholders, and translating institutional and operational information into clear recommendations. My public affairs experience is complemented by applied Business Analysis and strategic communication methods for documenting needs, improving workflows, and planning engagement. Familiarity with SQL, Python, Excel, and Tableau helps me coordinate reporting requirements and collaborate with analytical teams, while keeping Data Analysis as a complementary capability.</p>
+        <div class="expertise-connection" role="region" aria-labelledby="expertise-value-heading">
+          <div class="connection-heading">
+            <span class="connection-kicker">Professional value</span>
+            <h3 id="expertise-value-heading">How I can support organizations and consulting teams</h3>
+          </div>
+          <div class="connection-content">
+            <p>I can support organizations and consulting teams in coordinating complex initiatives, aligning stakeholders, and translating institutional and operational information into clear recommendations. My public affairs experience is complemented by applied Business Analysis and strategic communication methods for documenting needs, improving workflows, and planning engagement. Familiarity with SQL, Python, Excel, and Tableau helps me coordinate reporting requirements and collaborate with analytical teams, while keeping Data Analysis as a complementary capability.</p>
+            <div class="connection-focus" aria-label="Complementary strengths">
+              <span>Institutional coordination</span>
+              <span>Applied Business Analysis</span>
+              <span>Strategic communication &amp; reporting</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
