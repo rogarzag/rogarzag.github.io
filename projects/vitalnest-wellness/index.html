@@ -1,57 +1,197 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VitalNest Wellness — Website Relaunch | Rodrigo Garza García</title>
-<meta name="description" content="Business Analysis case study for VitalNest Wellness: stakeholder register, requirements traceability, communication planning and risk assessment.">
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VitalNest Wellness academic Business Analysis case study: stakeholder register, requirements traceability, communication planning, risk management, and professional application.">
+<meta name="theme-color" content="#101d2d">
 <link rel="canonical" href="https://rogarzag.github.io/projects/vitalnest-wellness/">
+<title>VitalNest Wellness — Website Relaunch | Rodrigo Garza García</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:#f5f7f8;color:#172638;font:17px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:1000px;margin:auto;padding:40px 24px 72px}a{color:#087e83;text-underline-offset:4px}a:hover{color:#06686c}
-a:focus-visible{outline:3px solid #087e83;outline-offset:4px;border-radius:3px}
-header{border-bottom:1px solid #dfe6e9;padding-bottom:30px}
-h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1;margin:18px 0 12px;letter-spacing:-.025em}
-h2{font-size:1.55rem;line-height:1.3;margin:42px 0 14px}h3{font-size:1.12rem;margin:0 0 8px}
-p{margin:0 0 14px}.meta,.muted,small{color:#5e6d7d}.subtitle{font-size:1.15rem;font-weight:650;margin:0 0 14px}
-.intro{font-size:1.06rem;max-width:850px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.button{display:inline-block;padding:10px 16px;border:1px solid #087e83;border-radius:8px;background:#fff;color:#087e83;text-decoration:none;font-weight:650;font-size:.93rem;line-height:1.35}
-.button:hover{background:#e4f3f1;color:#06686c}.button.primary{background:#087e83;color:#fff;border-color:#087e83}
-.button.primary:hover{background:#06686c;color:#fff}.back{font-size:.93rem;text-decoration:none}
-.cover{display:block;width:100%;max-width:700px;height:auto;margin:23px auto;border-radius:12px}
-.metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0}
-.metric{background:#fff;border:1px solid #dfe6e9;border-radius:12px;padding:15px}
-.metric strong{display:block;color:#087e83;font-size:1.8rem;line-height:1.2}.metric span{font-size:.86rem;color:#536475}
-.deliverables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
-.deliverable{background:white;padding:23px;border-radius:13px;border:1px solid #dfe6e9}
-.deliverable small{color:#087e83;font-weight:750;letter-spacing:.08em}.deliverable p{font-size:.96rem;color:#526475}
-.note{background:#eef3f5;border-left:3px solid #8aa0ad;padding:13px 16px;border-radius:0 8px 8px 0;font-size:.93rem}
-footer{margin-top:45px;border-top:1px solid #dfe6e9;padding-top:22px}
-@media(max-width:650px){main{padding:25px 17px 56px}.deliverables{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style></head><body><main>
-<header><a class="back" href="../../#projects">&larr; All projects</a>
-<p class="meta">IBM Business Analysis &middot; Academic Case Study &middot; December 2026 &middot; Rodrigo Garza García</p>
+:root{--ink:#172638;--muted:#5e6d7d;--teal:#087e83;--paper:#f5f7f8;--line:#dfe6e9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1040px;margin:auto;padding:30px 24px 58px}
+a{color:var(--teal);text-underline-offset:4px}
+a:hover{color:#06686c}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:4px;border-radius:3px}
+.back{font-size:.91rem;text-decoration:none;font-weight:650}
+.meta{color:var(--muted);font-size:.86rem;margin:7px 0 0}
+h1{font-size:clamp(2rem,4.1vw,3rem);letter-spacing:-.034em;line-height:1.12;margin:14px 0 8px}
+h2{font-size:1.42rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 13px}
+h3{font-size:1.04rem;line-height:1.35;margin:0 0 7px}
+p{margin:0 0 13px}
+.intro{font-size:1.07rem;color:#324658;line-height:1.55;margin:0 0 18px}
+.eyebrow{display:block;font-size:.73rem;font-weight:800;letter-spacing:.09em;color:var(--teal);text-transform:uppercase;margin-bottom:8px}
+.hero{padding-bottom:24px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:30px;align-items:center;margin-top:17px}
+.hero-visual{background:#eef5f5;border:1px solid #d5e4e6;border-radius:14px;padding:12px;min-width:0}
+.hero-visual img{display:block;max-width:100%;width:100%;height:auto;border-radius:9px}
+.subtitle{font-weight:700;color:#344c5f;font-size:1.04rem;margin:0 0 13px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0 0}
+.button{display:inline-block;padding:9px 14px;border:1px solid var(--teal);border-radius:8px;background:white;color:var(--teal);font-weight:650;font-size:.88rem;line-height:1.4;text-decoration:none}
+.button:hover{background:#e4f3f1}
+.button.primary{color:white;background:var(--teal)}
+.button.primary:hover{background:#06686c}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0 0}
+.metric{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 15px;display:flex;align-items:center;gap:11px}
+.metric strong{font-size:1.52rem;line-height:1;color:var(--teal)}
+.metric span{font-size:.83rem;color:#526475;line-height:1.2}
+section{margin:27px 0 0}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:19px 21px}
+.panel p:last-child{margin-bottom:0}
+.list{padding-left:19px;margin:9px 0 0}
+.list li{margin:5px 0}
+.small{font-size:.91rem;color:#526475}
+.case-line{border-top:1px solid var(--line);padding-top:10px;margin-top:9px}
+.workflow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:15px 0 0}
+.workflow div{background:#e9f3f2;border:1px solid #d1e3e1;border-radius:9px;padding:11px 12px;font-size:.87rem;line-height:1.4}
+.workflow span{display:block;text-transform:uppercase;letter-spacing:.06em;color:var(--teal);font-size:.69rem;font-weight:800;margin-bottom:3px}
+.table-wrap{overflow-x:auto;border-radius:11px;border:1px solid var(--line);background:white}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{padding:10px 14px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}
+th{width:29%;background:#f1f6f6;font-weight:700}
+tr:last-child th,tr:last-child td{border-bottom:none}
+.deliverables{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.deliverable{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.deliverable .head{display:flex;gap:11px;justify-content:space-between;align-items:flex-start}
+.deliverable .head span{color:var(--teal);font-weight:800;font-size:.76rem;white-space:nowrap}
+.deliverable p{font-size:.9rem;color:#526475;line-height:1.48;margin:0 0 12px}
+.deliverable a{font-size:.9rem;font-weight:700;text-decoration:none}
+.deliverable a:hover{text-decoration:underline}
+.note{background:#eef3f5;border-left:3px solid #8aa0ad;padding:12px 15px;border-radius:0 8px 8px 0;font-size:.89rem;color:#405468}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.9rem}
+footer a{text-decoration:none}
+@media(max-width:750px){main{padding:25px 17px 50px}.hero-grid,.two-col,.deliverables{grid-template-columns:1fr}.hero-visual{max-width:510px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.workflow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:450px){.metrics{gap:8px}.metric{padding:11px 9px;gap:7px}.metric strong{font-size:1.3rem}.metric span{font-size:.77rem}.workflow div{padding:9px}}
+</style>
+</head>
+<body><main>
+<header class="hero">
+<a class="back" href="../../#projects">← All projects</a>
+<p class="meta">IBM Business Analysis · Academic Case Study · December 2026 · Rodrigo Garza García</p>
+<div class="hero-grid">
+<div>
+<span class="eyebrow">Business Analysis &amp; Project Planning</span>
 <h1>VitalNest Wellness — Website Relaunch</h1>
-<p class="subtitle">Business Analysis &amp; Project Planning</p>
-<p class="intro">A planning case that connects stakeholder needs, business requirements, communication activities and potential risks to support the relaunch of an e-commerce website.</p>
-<div class="actions"><a class="button primary" href="docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) &nearr;</a><a class="button" href="#deliverables">View four deliverables &darr;</a><a class="button" href="docs/05_Professional_Reflection_Business_Analysis.pdf" target="_blank" rel="noopener">Professional reflection (PDF) &nearr;</a></div>
-<img class="cover" src="cover.svg" alt="Four Business Analysis deliverables for the VitalNest Wellness website relaunch">
+<p class="intro">A practical planning case that connects business needs, stakeholder expectations, website requirements, communications and project risks.</p>
+<p class="small">The proposed relaunch aims to improve the shopping experience, support online sales and strengthen customer engagement for a fictional health and wellness company.</p>
+<div class="actions">
+<a class="button primary" href="#deliverables">Explore four deliverables ↓</a>
+<a class="button" href="docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) ↗</a>
+</div>
+</div>
+<div class="hero-visual"><img src="cover.svg" width="960" height="540" alt="Four linked Business Analysis deliverables: stakeholders, requirements, communications and risks"></div>
+</div>
+<div class="metrics" aria-label="Project coverage">
+<div class="metric"><strong>6</strong><span>Stakeholder roles</span></div>
+<div class="metric"><strong>8</strong><span>Requirements</span></div>
+<div class="metric"><strong>11</strong><span>Communications</span></div>
+<div class="metric"><strong>7</strong><span>Project risks</span></div>
+</div>
 </header>
-<section><h2>The business challenge</h2>
-<p>VitalNest Wellness is a fictional health and wellness company with an outdated online store. The proposed relaunch aims to improve product discovery, online sales and customer engagement through a better catalog, subscriptions, customer reviews and a personalized dashboard. Data migration and integration are also important to the plan.</p>
-<p>The Business Analyst's role is to link stakeholder expectations and website requirements with business goals, practical communication and early risk management.</p>
-<div class="metric-grid"><div class="metric"><strong>6</strong><span>Stakeholder roles</span></div><div class="metric"><strong>8</strong><span>Requirements</span></div><div class="metric"><strong>11</strong><span>Communications</span></div><div class="metric"><strong>7</strong><span>Project risks</span></div></div>
+
+<section aria-labelledby="business-need">
+<h2 id="business-need">The business challenge</h2>
+<div class="two-col">
+<div class="panel">
+<h3>Why the relaunch matters</h3>
+<p>VitalNest's current website has poor usability, slow load times and limited e-commerce functions. The business needs a better digital experience while keeping customer information accurate and available.</p>
+<p class="small">The case focuses on planning and decision support before development and launch.</p>
+</div>
+<div class="panel">
+<h3>Planned website improvements</h3>
+<ul class="list small">
+<li>Redesigned product catalog with easier filters.</li>
+<li>Subscriptions for selected high-demand products.</li>
+<li>Customer reviews on product pages.</li>
+<li>Customer dashboard for orders and subscriptions.</li>
+</ul>
+</div>
+</div>
 </section>
-<section id="deliverables"><h2>Four Business Analysis deliverables</h2>
+
+<section aria-labelledby="approach">
+<h2 id="approach">How the analysis fits together</h2>
+<p class="small">The four documents provide a connected view of the project, from business objectives and stakeholder needs to requirements, communication and risk responses.</p>
+<div class="workflow">
+<div><span>01 · People</span><strong>Identify stakeholders</strong><br>Who is involved and what matters to them?</div>
+<div><span>02 · Needs</span><strong>Trace requirements</strong><br>What should the website deliver and how will it be checked?</div>
+<div><span>03 · Coordination</span><strong>Plan communication</strong><br>Who receives updates, when, and for what purpose?</div>
+<div><span>04 · Uncertainty</span><strong>Assess risks</strong><br>What could affect delivery and how should the team respond?</div>
+</div>
+</section>
+
+<section aria-labelledby="documents" id="deliverables">
+<h2 id="documents">Project deliverables</h2>
 <div class="deliverables">
-<article class="deliverable"><small>01 / STAKEHOLDER ENGAGEMENT</small><h3>Stakeholder Register</h3><p>Identifies six stakeholder roles, their responsibilities, interests, influence, expected outcomes and communication preferences.</p><a href="docs/01_VitalNest_Stakeholder_Register.pdf" target="_blank" rel="noopener">Open Stakeholder Register (PDF) &nearr;</a></article>
-<article class="deliverable"><small>02 / REQUIREMENTS MANAGEMENT</small><h3>Requirements Traceability Matrix</h3><p>Connects eight website requirements to business objectives, owners, acceptance criteria, verification methods and related project risks.</p><a href="docs/02_VitalNest_Requirements_Traceability.pdf" target="_blank" rel="noopener">Open Traceability Matrix (PDF) &nearr;</a></article>
-<article class="deliverable"><small>03 / PROJECT COMMUNICATION</small><h3>Communications Plan</h3><p>Organizes eleven activities by audience, owner, channel, frequency and purpose, from kickoff to post-launch review.</p><a href="docs/03_VitalNest_Communications_Plan.pdf" target="_blank" rel="noopener">Open Communications Plan (PDF) &nearr;</a></article>
-<article class="deliverable"><small>04 / RISK MANAGEMENT</small><h3>Risk Register</h3><p>Documents seven potential threats using cause, event and impact statements, probability-impact ratings, triggers and planned responses.</p><a href="docs/04_VitalNest_Risk_Register.pdf" target="_blank" rel="noopener">Open Risk Register (PDF) &nearr;</a></article>
-</div></section>
-<section><h2>Applying the tools to professional experience</h2>
-<p>The project also provides a practical connection to my experience in strategic planning, institutional coordination and executive reporting at Mexico's Ministry of Foreign Affairs. These Business Analysis methods can help structure responsibilities, connect needs to requirements, organize communication and identify possible delays earlier.</p>
-<div class="actions"><a class="button primary" href="docs/05_Professional_Reflection_Business_Analysis.pdf" target="_blank" rel="noopener">Professional reflection (PDF) &nearr;</a><a class="button" href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files &nearr;</a><a class="button" href="README.md" target="_blank" rel="noopener">Project documentation &nearr;</a></div>
+<article class="deliverable">
+<div class="head"><h3>Stakeholder Register</h3><span>01 / 06 roles</span></div>
+<p>Maps roles, interests, attitudes, influence, success criteria and preferred communication for the CEO, project team, vendor and customer representative.</p>
+<a href="docs/01_VitalNest_Stakeholder_Register.pdf" target="_blank" rel="noopener">View Stakeholder Register (PDF) ↗</a>
+</article>
+<article class="deliverable">
+<div class="head"><h3>Requirements Traceability Matrix</h3><span>02 / 08 items</span></div>
+<p>Links proposed website features to business objectives, owners, priorities, acceptance criteria, testing methods and related risks.</p>
+<a href="docs/02_VitalNest_Requirements_Traceability.pdf" target="_blank" rel="noopener">View Traceability Matrix (PDF) ↗</a>
+</article>
+<article class="deliverable">
+<div class="head"><h3>Communications Plan</h3><span>03 / 11 items</span></div>
+<p>Organizes project updates, reviews and meetings by audience, owner, channel, frequency and purpose, from kickoff to post-launch review.</p>
+<a href="docs/03_VitalNest_Communications_Plan.pdf" target="_blank" rel="noopener">View Communications Plan (PDF) ↗</a>
+</article>
+<article class="deliverable">
+<div class="head"><h3>Risk Register</h3><span>04 / 07 risks</span></div>
+<p>Documents potential threats using cause, event and impact, and assigns owners, probability, impact, triggers and planned responses.</p>
+<a href="docs/04_VitalNest_Risk_Register.pdf" target="_blank" rel="noopener">View Risk Register (PDF) ↗</a>
+</article>
+</div>
 </section>
-<section><h2>Scope and learning</h2>
-<p class="note">This is an academic planning exercise based on the IBM Business Analyst Professional Certificate, <em>Business Analysis: Project and Stakeholder Management</em>. It is not a live website implementation. Proposed acceptance criteria, ratings and communication steps are planning examples; no completed testing, launch or measured results are claimed.</p>
+
+<section aria-labelledby="traceability">
+<h2 id="traceability">Example: linking a requirement to a risk</h2>
+<p class="small">The customer dashboard illustrates how the documents connect. This is a planning example, not a completed test.</p>
+<div class="table-wrap">
+<table>
+<tbody>
+<tr><th scope="row">Business objective</th><td>Improve customer self-service and access to account information.</td></tr>
+<tr><th scope="row">Requirement</th><td><strong>REQ-04 — Customer Dashboard:</strong> display order history and allow subscription management.</td></tr>
+<tr><th scope="row">Acceptance check</th><td>During UAT, a user can view orders and manage subscriptions with consistent account information.</td></tr>
+<tr><th scope="row">Related risks</th><td><strong>R-06 — Integration:</strong> connected systems might display inconsistent order or subscription information.</td></tr>
+<tr><th scope="row">Proposed response</th><td>Check integration with the development vendor, correct mismatches and retest the user journeys.</td></tr>
+</tbody>
+</table>
+</div>
 </section>
-<footer><a class="back" href="../../#projects">&larr; All projects</a></footer></main></body></html>
+
+<section aria-labelledby="experience">
+<h2 id="experience">Connection to professional experience</h2>
+<div class="two-col">
+<div>
+<p>My experience at Mexico's Ministry of Foreign Affairs involved strategic planning, coordination across institutional areas, executive reporting and follow-up on priorities.</p>
+<p>These Business Analysis tools provide a more structured way to document stakeholders, track requirements, plan communication and anticipate risks in different organizational settings.</p>
+</div>
+<div class="panel">
+<span class="eyebrow">Professional application</span>
+<h3>From Institutional Coordination to Business Analysis</h3>
+<p class="small">A separate reflection explains how the methods used in this case can complement prior experience without presenting them as tools used in my former role.</p>
+<div class="actions">
+<a class="button primary" href="docs/05_Professional_Reflection_Business_Analysis.pdf" target="_blank" rel="noopener">Professional reflection (PDF) ↗</a>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="context">
+<h2 id="context">Scope and project documentation</h2>
+<p class="note">Academic case study based on IBM's <em>Business Analysis: Project and Stakeholder Management</em> course. The documents present proposed requirements, communication activities, risk assessments and validation criteria. The website was not developed or launched in this project, and no actual UAT or business results are claimed.</p>
+<div class="actions">
+<a class="button" href="docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a>
+<a class="button" href="README.md" target="_blank" rel="noopener">Project README ↗</a>
+<a class="button" href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files ↗</a>
+</div>
+</section>
+<footer><a href="../../#projects">← All projects</a><a href="https://rogarzag.github.io/">Professional website</a></footer>
+</main></body></html>
