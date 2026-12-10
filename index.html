@@ -183,6 +183,13 @@
     .timeline-item h3 { margin: 0 0 5px; font-size: 1.05rem; }
     .timeline-item .meta { color: var(--teal); font-size: .82rem; font-weight: 750; margin-bottom: 9px; }
     .timeline-item p { margin: 0; color: var(--muted); font-size: .93rem; text-align: left; }
+    /* Justify substantial professional narratives on wider screens; keep cards and summaries left-aligned. */
+    #about .about-grid > article.panel p,
+    #experience .primary-experience .role-item p {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
     .contact { background: var(--navy); color: white; }
     .contact .section-intro { color: #c4d0d9; }
     .contact-row { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
@@ -210,6 +217,8 @@
       .skills { grid-template-columns: 1fr; }
       .skill-card:last-child { grid-column: auto; }
       .project-grid, .credentials-grid, .timeline, .engagement-grid, .role-list { grid-template-columns: 1fr; }
+      #about .about-grid > article.panel p,
+      #experience .primary-experience .role-item p { text-align: left; hyphens: none; }
       .publication-list { grid-template-columns: 1fr; }
       .project-featured { grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "preview" "details"; }
       .project-featured .project-media { width: min(100%, 320px); max-height: 260px; justify-self: center; }
@@ -361,8 +370,8 @@
       <div class="wrap">
         <div class="section-head">
           <div class="kicker">04 / Selected Projects</div>
-          <h2>From process models to business performance.</h2>
-          <p class="section-intro">Documented projects showing how I approach business needs, coordinate stakeholder information, model processes, and use data to support decisions.</p>
+          <h2>Connecting professional experience with applied analysis.</h2>
+          <p class="section-intro">Selected projects in Business Analysis, strategic communication, and data analytics—including frameworks informed by my institutional experience alongside academic and portfolio case studies.</p>
         </div>
         <div class="project-grid">
           <article class="project project-featured">
