@@ -1,11 +1,12 @@
-# VitalNest Wellness — Website Relaunch: Business Analysis Case Study
+# VitalNest Wellness — Project and Stakeholder Management
 
+**Case study:** Website Relaunch · Business Analysis & Project Planning  
 **Author:** [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)  
 **Professional focus:** Public & International Affairs · Business Analysis · Strategic Planning  
 **Portfolio page:** [VitalNest Wellness](https://rogarzag.github.io/projects/vitalnest-wellness/)  
-**GitHub project files:** [VitalNest Wellness — Website Relaunch](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness)  
+**GitHub project files:** [VitalNest Wellness — Project and Stakeholder Management](https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness)  
 **Project focus:** Stakeholder Analysis · Requirements Traceability · Communication Planning · Risk Assessment  
-**Project context:** IBM Business Analyst Professional Certificate; academic website relaunch case  
+**Project context:** IBM Business Analyst Professional Certificate; [Business Analysis: Project and Stakeholder Management](https://www.coursera.org/learn/business-analysis-project-and-stakeholder-management/home/welcome), academic website relaunch case  
 **Project coverage:** E-commerce website relaunch planning for a fictional health and wellness company  
 **Professional links:** [GitHub profile](https://github.com/rogarzag) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Professional Website](https://rogarzag.github.io/)
 
@@ -13,7 +14,7 @@
 
 VitalNest Wellness is a fictional health and wellness company planning to relaunch its outdated e-commerce website. The proposed solution includes a redesigned product catalog, subscriptions for selected products, customer reviews, and a personalized dashboard.
 
-The case brings together four practical Business Analysis documents to connect business objectives, stakeholder needs, proposed website requirements, project communications, and potential risks.
+The case applies project and stakeholder management through four practical Business Analysis documents to connect business objectives, stakeholder needs, proposed website requirements, project communications, and potential risks.
 
 ## Business Objectives and Scope
 
