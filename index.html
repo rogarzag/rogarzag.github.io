@@ -141,6 +141,15 @@
     .project-links { display: flex; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--line); padding-top: 15px; }
     .project-links a { color: var(--teal); font-size: .88rem; font-weight: 750; text-decoration: none; }
     .project-links a:hover { text-decoration: underline; }
+    .publication-subheading { margin: 28px 0 14px; font-size: 1.08rem; color: var(--ink); }
+    .publication-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .publication-row { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 17px 19px; display: flex; flex-direction: column; gap: 10px; }
+    .publication-row .publication-meta { color: var(--teal); font-size: .72rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+    .publication-row h3 { font-size: .94rem; line-height: 1.38; margin: 5px 0; }
+    .publication-row p { color: var(--muted); font-size: .86rem; line-height: 1.48; margin: 0; }
+    .publication-row a { color: var(--teal); font-size: .84rem; font-weight: 750; margin-top: auto; text-decoration: none; }
+    .publication-row a:hover { text-decoration: underline; }
+
 
     .credentials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .credential { border: 1px solid var(--line); border-radius: 15px; padding: 23px; background: white; }
@@ -191,6 +200,7 @@
       .skills { grid-template-columns: 1fr; }
       .skill-card:last-child { grid-column: auto; }
       .project-grid, .credentials-grid, .timeline, .engagement-grid, .role-list { grid-template-columns: 1fr; }
+      .publication-list { grid-template-columns: 1fr; }
       .project-featured { grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "preview" "details"; }
       .project-featured .project-media { width: min(100%, 320px); max-height: 260px; justify-self: center; }
 
@@ -449,7 +459,7 @@
         <div class="section-head">
           <div class="kicker">05 / Publications &amp; Analysis</div>
           <h2>Writing on foreign policy and international affairs.</h2>
-          <p class="section-intro">Selected Spanish-language articles and columns on foreign policy, public policy, and international affairs.</p>
+          <p class="section-intro">Selected analyses and columns examining foreign policy, public policy, international affairs, and institutional coordination.</p>
         </div>
         <div class="project-grid">
           <article class="project">
@@ -480,32 +490,24 @@
             <div class="tags"><span>International Affairs</span><span>Africa</span><span>Spanish</span></div>
             <div class="project-links"><a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">LinkedIn publication record ↗</a></div>
           </article>
-          <article class="project">
-            <div class="project-top"><span class="type">COMEXI · 2018</span><span aria-hidden="true">05</span></div>
-            <h3>Derechos humanos en la migración y el refugio</h3>
-            <p>Contribution addressing human rights considerations in migration and refugee protection.</p>
-            <div class="tags"><span>Human Rights</span><span>Migration</span><span>Spanish</span></div>
-            <div class="project-links"><a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">LinkedIn publication record ↗</a></div>
+        </div>
+        <h3 class="publication-subheading">Additional publications and columns</h3>
+        <div class="publication-list">
+          <article class="publication-row">
+            <div><span class="publication-meta">COMEXI · 2018</span><h3>Derechos humanos en la migración y el refugio</h3><p>Contribution addressing human rights considerations in migration and refugee protection.</p></div>
+            <a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">LinkedIn publication record ↗</a>
           </article>
-          <article class="project">
-            <div class="project-top"><span class="type">COMEXI · 2018</span><span aria-hidden="true">06</span></div>
-            <h3>El proceso de paz en la península coreana</h3>
-            <p>Commentary on the peace process on the Korean Peninsula and its regional and international implications.</p>
-            <div class="tags"><span>International Affairs</span><span>East Asia</span><span>Spanish</span></div>
-            <div class="project-links"><a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">LinkedIn publication record ↗</a></div>
+          <article class="publication-row">
+            <div><span class="publication-meta">COMEXI · 2018</span><h3>El proceso de paz en la península coreana</h3><p>Commentary on the peace process on the Korean Peninsula and its regional and international implications.</p></div>
+            <a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">LinkedIn publication record ↗</a>
           </article>
-          <article class="project">
-            <div class="project-top"><span class="type">Mexican Times · 2018</span><span aria-hidden="true">07</span></div>
-            <h3>Río de Janeiro: ¿seguridad pública, cortina de humo o elecciones presidenciales?</h3>
-            <p>Analysis of public security and the political context surrounding Brazil's 2018 presidential election.</p>
-            <div class="tags"><span>Brazil</span><span>Public Security</span><span>Spanish</span></div>
-            <div class="project-links"><a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">Publication record ↗</a></div>
+          <article class="publication-row">
+            <div><span class="publication-meta">Mexican Times · 2018</span><h3>Río de Janeiro: ¿seguridad pública, cortina de humo o elecciones presidenciales?</h3><p>Analysis of public security and the political context surrounding Brazil's 2018 presidential election.</p></div>
+            <a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener">Publication record ↗</a>
           </article>
-          <article class="project">
-            <div class="project-top"><span class="type">Milenio Diario · Columnist · 2016–2017</span><span aria-hidden="true">08</span></div>
-            <h3>Selected Columns on Public and International Affairs</h3>
-            <p>Wrote a biweekly column covering public affairs, politics, and international issues for the newspaper's Estado de México edition.</p>
-            <div class="tags"><span>Public Affairs</span><span>Politics</span><span>International Affairs</span><span>Spanish</span></div>
+          <article class="publication-row">
+            <div><span class="publication-meta">Milenio Diario · Columnist · 2016–2017</span><h3>Selected Columns on Public and International Affairs</h3><p>Wrote a biweekly column covering public affairs, politics, and international issues for the newspaper's Estado de México edition.</p></div>
+            
           </article>
         </div>
         <p style="margin:22px 0 0;color:#617181;font-size:.9rem">For publications without an active publisher page, see the <a href="https://www.linkedin.com/in/rodrigogarzamx/details/publications/" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">LinkedIn publication record ↗</a>.</p>
