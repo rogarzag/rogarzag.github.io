@@ -1,0 +1,82 @@
+%PDF-1.4
+%VitalNest
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4348 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (Project Overview) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (1) Tj ET
+BT 0.357 0.420 0.475 rg /F1 8.9 Tf 1 0 0 1 46.0 487.4 Tm (A planning case that connects business goals, key stakeholders, website requirements, project communications and risks.) Tj ET
+0.071 0.424 0.471 rg 40.0 441.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 452.5 Tm (The business challenge) Tj ET
+0.969 0.976 0.984 rg 40.0 350.9 762.0 90.4 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 425.3 Tm (COMPANY) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 425.3 Tm (GOAL) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 411.7 Tm (VitalNest Wellness is a fictional health and wellness company with an) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 400.6 Tm (outdated e-commerce website.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 411.7 Tm (Improve the shopping experience, support online sales and strengthen) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 400.6 Tm (customer engagement.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 384.1 Tm (PROPOSED WEBSITE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 384.1 Tm (PLANNING NEEDS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 370.5 Tm (A redesigned product catalog, subscription service, customer reviews and) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 359.4 Tm (a personalized customer dashboard.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 370.5 Tm (Data migration, secure handling of records, integration and coordination) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 359.4 Tm (among business and technical stakeholders.) Tj ET
+0.071 0.424 0.471 rg 40.0 312.9 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 324.1 Tm (Four Business Analysis deliverables) Tj ET
+0.969 0.976 0.984 rg 40.0 222.5 762.0 90.4 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 296.9 Tm (01 STAKEHOLDER REGISTER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 296.9 Tm (02 REQUIREMENTS TRACEABILITY) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 283.3 Tm (Six stakeholder roles, with interests, influence, communication needs) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 272.2 Tm (and success criteria.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 283.3 Tm (Eight requirements linked to business objectives, acceptance checks,) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 272.2 Tm (owners and project risks.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 255.7 Tm (03 COMMUNICATIONS PLAN) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 255.7 Tm (04 RISK REGISTER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 242.1 Tm (Eleven activities covering owner, audience, channel, frequency and) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 231.0 Tm (purpose.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 242.1 Tm (Seven threats covering cause, potential event, impact, triggers, owners) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 231.0 Tm (and planned responses.) Tj ET
+0.071 0.424 0.471 rg 40.0 184.5 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 195.7 Tm (Scope and interpretation) Tj ET
+0.969 0.976 0.984 rg 40.0 135.3 762.0 49.2 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 168.5 Tm (ACADEMIC CONTEXT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 168.5 Tm (LIMITATIONS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 154.9 Tm (An IBM Business Analyst course scenario used to practice project) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 143.8 Tm (planning and stakeholder management.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 154.9 Tm (This is a proposed analysis, not a live website implementation. No) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 143.8 Tm (tests, launch results or measured performance improvements are claimed.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000020 00000 n 
+0000000069 00000 n 
+0000000126 00000 n 
+0000000196 00000 n 
+0000000271 00000 n 
+0000000410 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4809
+%%EOF

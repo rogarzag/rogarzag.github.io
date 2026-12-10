@@ -1,0 +1,195 @@
+%PDF-1.4
+%VitalNest
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [5 0 R 7 0 R 9 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3887 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (04 / Risk Register) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (1) Tj ET
+BT 0.357 0.420 0.475 rg /F1 8.9 Tf 1 0 0 1 46.0 487.4 Tm (Seven proposed threats are assessed by 1-5 probability and impact ratings. Total initial score: 97 \(illustrative index, not a probability or) Tj ET
+BT 0.357 0.420 0.475 rg /F1 8.9 Tf 1 0 0 1 46.0 475.4 Tm (financial estimate\).) Tj ET
+0.071 0.424 0.471 rg 40.0 429.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 440.5 Tm (R-01 Schedule | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 441.7 Tm (P4 x I5 = 20) Tj ET
+0.969 0.976 0.984 rg 40.0 319.9 762.0 109.4 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 413.3 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 413.3 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 399.7 Tm (Core features depend on an external web development vendor.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 399.7 Tm (The vendor misses an agreed development milestone.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 383.2 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 383.2 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 369.6 Tm (The relaunch is delayed and connected features may remain unavailable.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 369.6 Tm (Missed interim deadlines or repeated overdue deliverables.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 353.1 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 353.1 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 339.5 Tm (Project Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 339.5 Tm (Review milestones, agree corrective actions and consider moving internal) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 328.4 Tm (resources if delays occur.) Tj ET
+0.071 0.424 0.471 rg 40.0 281.9 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 293.1 Tm (R-02 Scope | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 294.3 Tm (P3 x I4 = 12) Tj ET
+0.969 0.976 0.984 rg 40.0 161.4 762.0 120.5 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 265.9 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 265.9 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 252.3 Tm (Marketing prioritizes design while IT prioritizes technical feasibility) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 241.2 Tm (and data integrity.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 252.3 Tm (Unresolved disagreements delay approval or feature development.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 224.7 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 224.7 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 211.1 Tm (Schedule, requirements or delivered quality may be compromised.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 211.1 Tm (Repeated unresolved decisions in team check-ins.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 194.6 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 194.6 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 181.0 Tm (Project Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 181.0 Tm (Hold cross-team meetings, document trade-offs and escalate major) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 169.9 Tm (decisions.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4838 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (04 / Risk Register) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (2) Tj ET
+0.071 0.424 0.471 rg 40.0 468.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 479.5 Tm (R-03 Customer | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 480.7 Tm (P3 x I4 = 12) Tj ET
+0.969 0.976 0.984 rg 40.0 370.0 762.0 98.3 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 452.3 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 452.3 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 438.7 Tm (Some long-time customers know the previous website layout.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 438.7 Tm (Customers struggle with or reject the updated interface.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 422.2 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 422.2 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 408.6 Tm (Engagement, satisfaction or retention may fall.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 408.6 Tm (UAT reveals repeated navigation problems or negative feedback.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 392.1 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 392.1 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 378.5 Tm (Customer Representative) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 378.5 Tm (Gather UAT feedback, simplify confusing steps and provide user guidance.) Tj ET
+0.071 0.424 0.471 rg 40.0 332.0 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 343.2 Tm (R-04 Technical | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 344.4 Tm (P4 x I5 = 20) Tj ET
+0.969 0.976 0.984 rg 40.0 233.7 762.0 98.3 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 316.0 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 316.0 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 302.4 Tm (Customer, order and product records must move between platforms.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 302.4 Tm (Records are lost, incomplete or inconsistent during migration.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 285.9 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 285.9 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 272.3 Tm (Customer service and operations are disrupted; trust declines.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 272.3 Tm (Record count mismatches or missing data in migration tests.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 255.8 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 255.8 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 242.2 Tm (IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 242.2 Tm (Run repeated test migrations, reconcile data and prepare recovery steps.) Tj ET
+0.071 0.424 0.471 rg 40.0 195.7 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 206.9 Tm (R-05 Marketing | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 208.1 Tm (P2 x I3 = 6) Tj ET
+0.969 0.976 0.984 rg 40.0 86.3 762.0 109.4 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 179.7 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 179.7 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 166.1 Tm (The website relaunch changes the site structure and content.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 166.1 Tm (Organic search visibility or traffic decreases after launch.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 149.6 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 149.6 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 136.0 Tm (Customer acquisition or online sales may drop temporarily.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 136.0 Tm (Indexing problems or reduced organic visits around launch.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 119.5 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 119.5 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 105.9 Tm (Marketing Lead) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 105.9 Tm (Prepare SEO actions, monitor traffic in the first week and correct) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 94.8 Tm (issues.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3515 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (04 / Risk Register) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (3) Tj ET
+0.071 0.424 0.471 rg 40.0 468.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 479.5 Tm (R-06 Integration | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 480.7 Tm (P3 x I4 = 12) Tj ET
+0.969 0.976 0.984 rg 40.0 347.8 762.0 120.5 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 452.3 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 452.3 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 438.7 Tm (Dashboard information depends on catalog, subscriptions and migrated) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 427.6 Tm (records.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 438.7 Tm (One or more website features fail to synchronize.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 411.1 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 411.1 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 397.5 Tm (Customers see inconsistent orders or subscriptions.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 397.5 Tm (Failed integration tests or mismatched account details.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 381.0 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 381.0 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 367.4 Tm (IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 367.4 Tm (Test integration with the vendor, correct mismatches and retest user) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 356.3 Tm (journeys.) Tj ET
+0.071 0.424 0.471 rg 40.0 309.8 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 321.0 Tm (R-07 Security | Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 322.2 Tm (P3 x I5 = 15) Tj ET
+0.969 0.976 0.984 rg 40.0 200.4 762.0 109.4 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 293.8 Tm (CAUSE) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 293.8 Tm (POTENTIAL EVENT) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 280.2 Tm (Customer information must be handled securely during migration.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 280.2 Tm (A control fails or customer information is exposed.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 263.7 Tm (POSSIBLE IMPACT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 263.7 Tm (TRIGGER) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 250.1 Tm (Privacy concerns, disruption and loss of trust.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 250.1 Tm (Critical findings or unusual access alerts.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 233.6 Tm (RISK OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 233.6 Tm (RESPONSE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 220.0 Tm (IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 220.0 Tm (Test security controls, resolve critical findings and use incident) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 208.9 Tm (procedures if needed.) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000020 00000 n 
+0000000069 00000 n 
+0000000138 00000 n 
+0000000208 00000 n 
+0000000283 00000 n 
+0000000422 00000 n 
+0000004360 00000 n 
+0000004499 00000 n 
+0000009388 00000 n 
+0000009528 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+13095
+%%EOF

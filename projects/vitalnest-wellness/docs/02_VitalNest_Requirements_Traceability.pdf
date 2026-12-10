@@ -1,0 +1,266 @@
+%PDF-1.4
+%VitalNest
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4894 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (02 / Requirements Traceability Matrix) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (1) Tj ET
+BT 0.357 0.420 0.475 rg /F1 8.9 Tf 1 0 0 1 46.0 487.4 Tm (Eight proposed requirements linked to objectives, stakeholders, testable acceptance criteria, owners, dependencies and risks. Status values) Tj ET
+BT 0.357 0.420 0.475 rg /F1 8.9 Tf 1 0 0 1 46.0 475.4 Tm (are a proposed planning baseline.) Tj ET
+0.071 0.424 0.471 rg 40.0 429.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 440.5 Tm (REQ-01 Product Catalog) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 441.7 Tm (High | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 278.7 762.0 150.6 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 413.3 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 413.3 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 399.7 Tm (Redesign the catalog with a cleaner layout and filters for category,) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 388.6 Tm (price range and product rating.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 399.7 Tm (Make products easier to find, improve the browsing experience and) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 388.6 Tm (support online sales.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 372.1 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 372.1 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 358.5 Tm (Marketing Lead / Marketing Lead) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 358.5 Tm (During UAT, users can browse and filter products by category, price and) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 347.4 Tm (rating; Marketing reviews brand consistency.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 330.9 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 330.9 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 317.3 Tm (Catalog UAT; filter checks.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 317.3 Tm (REQ-04; REQ-08 | R-02, R-03, R-06) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 300.8 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 300.8 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 287.2 Tm (High priority stated in scenario.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 287.2 Tm (Status is proposed; no UAT results are available.) Tj ET
+0.071 0.424 0.471 rg 40.0 240.7 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 251.9 Tm (REQ-02 Subscription Service) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 253.1 Tm (High | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 90.1 762.0 150.6 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 224.7 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 224.7 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 211.1 Tm (Allow opt-in recurring deliveries for selected popular products, with) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 200.0 Tm (plan management and cancellation.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 211.1 Tm (Support retention, convenience and repeat purchases.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 183.5 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 183.5 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 169.9 Tm (CEO / Web Development Vendor) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 169.9 Tm (UAT users can start, view, change and cancel plans; dashboard shows) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 158.8 Tm (subscription information.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 142.3 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 142.3 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 128.7 Tm (Subscription UAT; functional checks.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 128.7 Tm (REQ-04; REQ-08 | R-01, R-06) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 112.2 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 112.2 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 98.6 Tm (High priority is proposed for planning.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 98.6 Tm (The scenario does not provide signed-off priority or test results.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4318 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (02 / Requirements Traceability Matrix) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (2) Tj ET
+0.071 0.424 0.471 rg 40.0 468.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 479.5 Tm (REQ-03 Customer Reviews) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 480.7 Tm (Medium | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 328.8 762.0 139.5 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 452.3 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 452.3 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 438.7 Tm (Display customer reviews on product detail pages.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 438.7 Tm (Support trust, informed purchasing and engagement.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 422.2 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 422.2 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 408.6 Tm (Business overview / Marketing Lead) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 408.6 Tm (Reviews are visible on test product pages and correctly linked to their) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 397.5 Tm (products.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 381.0 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 381.0 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 367.4 Tm (Product page review; UAT.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 367.4 Tm (REQ-01 | R-01, R-02) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 350.9 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 350.9 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 337.3 Tm (The feature is explicitly listed in the scenario overview.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 337.3 Tm (Detailed review moderation is not specified.) Tj ET
+0.071 0.424 0.471 rg 40.0 290.8 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 302.0 Tm (REQ-04 Customer Dashboard) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 303.2 Tm (High | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 140.2 762.0 150.6 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 274.8 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 274.8 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 261.2 Tm (Give customers order tracking, transaction history and subscription) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 250.1 Tm (management.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 261.2 Tm (Improve transparency, usability and self-service.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 233.6 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 233.6 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 220.0 Tm (Customer Representative / Web Development Vendor) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 220.0 Tm (UAT users can see orders and past purchases and manage subscriptions) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 208.9 Tm (with consistent account information.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 192.4 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 192.4 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 178.8 Tm (Dashboard UAT; integration checks.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 178.8 Tm (REQ-02; REQ-05; REQ-08 | R-03, R-06) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 162.3 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 162.3 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 148.7 Tm (High priority stated in scenario.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 148.7 Tm (IT Manager supports integration.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4356 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (02 / Requirements Traceability Matrix) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (3) Tj ET
+0.071 0.424 0.471 rg 40.0 468.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 479.5 Tm (REQ-05 Data Migration) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 480.7 Tm (Medium | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 317.7 762.0 150.6 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 452.3 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 452.3 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 438.7 Tm (Transfer customer information, order histories and product records to) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 427.6 Tm (the new platform.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 438.7 Tm (Maintain business continuity and accurate records.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 411.1 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 411.1 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 397.5 Tm (IT Manager / IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 397.5 Tm (Test migrations reconcile transferred records against the source with no) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 386.4 Tm (unexplained data loss.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 369.9 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 369.9 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 356.3 Tm (Migration test runs and reconciliation.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 356.3 Tm (REQ-04; REQ-06; REQ-08 | R-04, R-07) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 339.8 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 339.8 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 326.2 Tm (Medium priority stated in scenario.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 326.2 Tm (Full data completeness is a launch dependency.) Tj ET
+0.071 0.424 0.471 rg 40.0 279.7 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 290.9 Tm (REQ-06 Data Security) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 292.1 Tm (High | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 140.2 762.0 139.5 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 263.7 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 263.7 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 250.1 Tm (Protect customer information during migration and on the new website.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 250.1 Tm (Maintain trust and secure business information.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 233.6 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 233.6 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 220.0 Tm (IT Manager / IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 220.0 Tm (Security review confirms migration controls are tested and no critical) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 208.9 Tm (findings remain at release.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 192.4 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 192.4 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 178.8 Tm (Security checklist; migration security review.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 178.8 Tm (REQ-05 | R-07) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 162.3 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 162.3 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 148.7 Tm (Priority and checks proposed for the exercise.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 148.7 Tm (Scenario requires strict security; specific controls are not stated.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595.28] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4401 >>
+stream
+0.094 0.188 0.294 rg 0.0 514.3 842.0 81.0 re f
+BT 1.000 1.000 1.000 rg /F2 17 Tf 1 0 0 1 40.0 558.3 Tm (VITALNEST WELLNESS) Tj ET
+BT 0.843 0.941 0.941 rg /F1 10.4 Tf 1 0 0 1 40.0 535.9 Tm (02 / Requirements Traceability Matrix) Tj ET
+0.847 0.890 0.902 RG 0.6 w 40 38.3 m 802 38.3 l S
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 40.0 21.9 Tm (Rodrigo Garza | IBM Business Analyst | Academic case study | December 2026) Tj ET
+BT 0.357 0.420 0.475 rg /F1 7.4 Tf 1 0 0 1 796.0 21.9 Tm (4) Tj ET
+0.071 0.424 0.471 rg 40.0 468.3 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 479.5 Tm (REQ-07 Website Performance) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 480.7 Tm (Medium | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 328.8 762.0 139.5 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 452.3 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 452.3 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 438.7 Tm (Improve website page loading compared with the current outdated website.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 438.7 Tm (Reduce browsing friction and improve customer experience.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 422.2 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 422.2 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 408.6 Tm (Business overview / IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 408.6 Tm (Compare representative page tests with a current-site baseline and an) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 397.5 Tm (agreed performance target.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 381.0 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 381.0 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 367.4 Tm (Performance comparison and test report.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 367.4 Tm (REQ-01; REQ-04 | R-06) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 350.9 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 350.9 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 337.3 Tm (No numeric speed target is provided.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 337.3 Tm (The team must define and approve a target before acceptance.) Tj ET
+0.071 0.424 0.471 rg 40.0 290.8 762.0 28.0 re f
+BT 1.000 1.000 1.000 rg /F2 10.8 Tf 1 0 0 1 52.0 302.0 Tm (REQ-08 Data Integration) Tj ET
+BT 1.000 1.000 1.000 rg /F1 7.6 Tf 1 0 0 1 680.0 303.2 Tm (High | Not Started) Tj ET
+0.969 0.976 0.984 rg 40.0 140.2 762.0 150.6 re f
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 274.8 Tm (REQUIREMENT) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 274.8 Tm (BUSINESS OBJECTIVE) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 261.2 Tm (Synchronize catalog, subscription and order information across the new) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 250.1 Tm (website and dashboard.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 261.2 Tm (Provide consistent information across connected website features.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 233.6 Tm (SOURCE / OWNER) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 233.6 Tm (ACCEPTANCE CRITERIA) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 220.0 Tm (IT Manager / IT Manager) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 220.0 Tm (Integration checks and UAT show consistent product, order and) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 208.9 Tm (subscription details in all related features.) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 192.4 Tm (VERIFICATION) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 192.4 Tm (LINKS / RISKS) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 178.8 Tm (Integration testing; UAT.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 178.8 Tm (REQ-01, REQ-02, REQ-04, REQ-05 | R-04, R-06) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 52.0 162.3 Tm (NOTES) Tj ET
+BT 0.357 0.420 0.475 rg /F2 7 Tf 1 0 0 1 430.0 162.3 Tm (INTERPRETATION) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 52.0 148.7 Tm (Integration is explicitly required by the scenario.) Tj ET
+BT 0.090 0.149 0.220 rg /F1 8.6 Tf 1 0 0 1 430.0 148.7 Tm (High priority is proposed for planning.) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000020 00000 n 
+0000000069 00000 n 
+0000000145 00000 n 
+0000000215 00000 n 
+0000000290 00000 n 
+0000000429 00000 n 
+0000005374 00000 n 
+0000005513 00000 n 
+0000009882 00000 n 
+0000010022 00000 n 
+0000014430 00000 n 
+0000014571 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+19024
+%%EOF
