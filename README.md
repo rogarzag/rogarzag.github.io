@@ -18,7 +18,7 @@ The homepage is organized into **About**, **Expertise**, **Projects**, **Publica
 
 | Area | Project | Focus |
 |---|---|---|
-| Business Analysis | [VitalNest Wellness — Project and Stakeholder Management](https://rogarzag.github.io/projects/vitalnest-wellness/) | Stakeholders, traceability, communications, and risk planning |
+| Business Analysis | [VitalNest Wellness — Project and Stakeholder Management](https://rogarzag.github.io/projects/vitalnest-wellness/) | **Latest project** · Stakeholders, traceability, communications, and risk planning |
 | Business Analysis | [Mobi-e-rides](https://rogarzag.github.io/projects/mobi-e-rides/) | Requirements, use cases, data and process models |
 | Business Analysis | [QuickService Delivery](https://rogarzag.github.io/projects/quickservice-delivery/) | Order management process mapping |
 | Business Analysis | [News Channel Program](https://rogarzag.github.io/projects/news-channel-program/) | UML use case modeling |
