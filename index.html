@@ -136,13 +136,6 @@
     .project-links { display: flex; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--line); padding-top: 15px; }
     .project-links a { color: var(--teal); font-size: .88rem; font-weight: 750; text-decoration: none; }
     .project-links a:hover { text-decoration: underline; }
-    .project-spotlight { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 18px; background: #e4f3f1; border: 1px solid #bfddda; border-radius: 14px; padding: 17px 23px; margin: 0 0 20px; }
-    .project-spotlight .spotlight-eyebrow { display: block; color: #087e83; font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 3px; }
-    .project-spotlight strong { display: block; font-size: 1.05rem; line-height: 1.35; color: #172638; }
-    .project-spotlight p { font-size: .87rem; color: #526475; margin: 4px 0 0; line-height: 1.42; }
-    .project-spotlight a { color: #087e83; font-size: .9rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
-    .project-spotlight a:hover { text-decoration: underline; }
-    @media (max-width: 760px) { .project-spotlight { grid-template-columns: 1fr; gap: 7px; padding: 16px; } .project-spotlight a { white-space: normal; } }
 
     .credentials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .credential { border: 1px solid var(--line); border-radius: 15px; padding: 23px; background: white; }
@@ -301,44 +294,35 @@
           <h2>From process models to business performance.</h2>
           <p class="section-intro">Selected work in Business Analysis, stakeholder engagement, process modeling, performance measurement, and decision-oriented reporting.</p>
         </div>
-        <div class="project-spotlight" aria-label="Recently added Business Analysis project">
-          <div>
-            <span class="spotlight-eyebrow">Latest IBM Business Analysis case study</span>
-            <strong>VitalNest Wellness — Website Relaunch</strong>
-            <p>Four linked deliverables: stakeholder analysis, requirements traceability, communication planning, and risk assessment.</p>
-          </div>
-          <a href="projects/vitalnest-wellness/" aria-label="Explore VitalNest Wellness case study">Explore case study ↗</a>
-        </div>
         <div class="project-grid">
           <article class="project project-featured">
-            <div class="project-top"><span class="type">Applied Framework · Strategy &amp; Communication</span><span aria-hidden="true">01</span></div>
-            <img class="project-media diagram" width="3215" height="2821" src="projects/connecting-strategy-communication/corporate-reporting-workflow.png" alt="Corporate reporting workflow with information validation and release approval decisions" loading="lazy">
+            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">01</span></div>
+            <img class="project-media diagram" src="projects/vitalnest-wellness/cover.svg" alt="Four Business Analysis deliverables for the VitalNest Wellness website relaunch" loading="lazy">
             <div class="project-featured-body">
+              <h3>VitalNest Wellness — Project and Stakeholder Management</h3>
+            <p>Applied project and stakeholder management methods to a proposed website relaunch, connecting stakeholder needs, requirements, communications and risk responses with business objectives.</p>
+            <div class="result"><strong>Key takeaway:</strong> Four coordinated deliverables document six stakeholder roles, eight requirements, eleven communication activities and seven potential risks. The case focuses on planning rather than website implementation.</div>
+            <div class="tags"><span>Stakeholder Engagement</span><span>Requirements Traceability</span><span>Communication Planning</span><span>Risk Assessment</span></div>
+            <div class="project-links"><a href="projects/vitalnest-wellness/">View case study ↗</a><a href="projects/vitalnest-wellness/docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) ↗</a><a href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files ↗</a></div>
+            </div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="type">Applied Framework · Strategy &amp; Communication</span><span aria-hidden="true">02</span></div>
+            <img class="project-media diagram" width="3215" height="2821" src="projects/connecting-strategy-communication/corporate-reporting-workflow.png" alt="Corporate reporting workflow with information validation and release approval decisions" loading="lazy">
               <h3>Connecting Strategy, Communication &amp; Stakeholder Engagement</h3>
               <p>Developed an adaptable framework for translating organizational priorities into communication, stakeholder engagement and corporate reporting.</p>
               <div class="result"><strong>Key takeaway:</strong> Two process models show how to coordinate contributors, validate information and adjust communication based on audience feedback.</div>
               <div class="tags"><span>Strategic Communication</span><span>Stakeholder Analysis</span><span>Reporting</span><span>Process Modeling</span></div>
               <div class="project-links"><a href="projects/connecting-strategy-communication/">View project ↗</a><a href="projects/connecting-strategy-communication/executive-overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a><a href="https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement" target="_blank" rel="noopener">GitHub repository ↗</a></div>
-            </div>
           </article>
           <article class="project">
-            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">02</span></div>
+            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">03</span></div>
             <img class="project-media diagram" src="projects/mobi-e-rides/erd.png" alt="Mobi-e-rides entity relationship diagram linking Customer, Bike and Rental" loading="lazy">
             <h3>Mobi-e-rides — End-to-End Business Analysis</h3>
             <p>Developed an end-to-end business analysis case for a proposed bicycle and e-bike rental platform, translating stakeholder needs into prioritized requirements, traceability and solution models.</p>
             <div class="result"><strong>Key takeaway:</strong> Three priority requirements documented with MoSCoW and traceability, plus ERD, UML use-case and rental-process models. The academic case includes alternatives for bike unavailability and payment rejection.</div>
             <div class="tags"><span>Stakeholders</span><span>Requirements</span><span>MoSCoW</span><span>Traceability</span><span>UML</span><span>ERD</span><span>Process Modeling</span></div>
             <div class="project-links"><a href="projects/mobi-e-rides/">View case study ↗</a><a href="projects/mobi-e-rides/Mobi_e_rides_BA_Final_Project_Rodrigo_Garza.pdf" target="_blank" rel="noopener">Project report (PDF) ↗</a><a href="https://github.com/rogarzag/mobi-e-rides-business-analysis" target="_blank" rel="noopener">Project repository ↗</a></div>
-          </article>
-
-          <article class="project">
-            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">03</span></div>
-            <img class="project-media diagram" src="projects/vitalnest-wellness/cover.svg" alt="Four Business Analysis deliverables for the VitalNest Wellness website relaunch" loading="lazy">
-            <h3>VitalNest Wellness — Website Relaunch</h3>
-            <p>Developed a website relaunch planning case connecting stakeholder needs, proposed requirements, project communications and risk responses with business objectives.</p>
-            <div class="result"><strong>Key takeaway:</strong> Four coordinated deliverables document six stakeholder roles, eight requirements, eleven communication activities and seven potential risks. The case focuses on planning rather than website implementation.</div>
-            <div class="tags"><span>Stakeholder Engagement</span><span>Requirements Traceability</span><span>Communication Planning</span><span>Risk Assessment</span></div>
-            <div class="project-links"><a href="projects/vitalnest-wellness/">View case study ↗</a><a href="projects/vitalnest-wellness/docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) ↗</a><a href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files ↗</a></div>
           </article>
           <article class="project">
             <div class="project-top"><span class="type">IBM Business Analysis</span><span aria-hidden="true">04</span></div>
@@ -406,7 +390,7 @@
         </div>
         <p style="margin:22px 0 0;color:#617181;font-size:.9rem">More analytical work is available on <a href="https://github.com/rogarzag" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">GitHub ↗</a> and <a href="https://public.tableau.com/app/profile/rodrigo.garza.garcia" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">Tableau Public ↗</a>.</p>
       </div>
-    </section>
+</section>
 
     <section class="projects" id="publications">
       <div class="wrap">
