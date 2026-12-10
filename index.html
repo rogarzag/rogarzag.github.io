@@ -67,7 +67,7 @@
     h1 { font-size: clamp(2.65rem, 6vw, 4.7rem); line-height: 1.06; letter-spacing: -.045em; margin: 17px 0 18px; max-width: 780px; }
     .hero h1 span { color: #83d4cd; }
     .hero-lead { color: #d0dbe3; font-size: clamp(1.08rem, 2vw, 1.28rem); max-width: 720px; margin: 0 0 28px; }
-    .hero-copy { color: #b9c8d4; max-width: 690px; margin: 0 0 30px; text-align: justify; text-justify: inter-word; }
+    .hero-copy { color: #b9c8d4; max-width: 690px; margin: 0 0 30px; text-align: left; }
     .actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-radius: 999px; padding: 11px 19px; font-weight: 700; font-size: .93rem; text-decoration: none; transition: transform .18s ease, background .18s ease; }
     .btn:hover { transform: translateY(-2px); }
@@ -88,7 +88,7 @@
     .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 24px; }
     .panel { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
     .panel p:first-child { margin-top: 0; }
-    #about .about-grid > article.panel p { text-align: justify; }
+    #about .about-grid > article.panel p { text-align: left; }
     .panel p:last-child { margin-bottom: 0; }
     .facts { display: grid; gap: 16px; }
     .fact { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
@@ -102,7 +102,7 @@
     .skill-card { background: var(--white); border: 1px solid var(--line); border-radius: 15px; padding: 23px; height: 100%; }
     .skill-card .num { color: var(--teal); font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
     .skill-card h3 { margin: 8px 0 7px; font-size: 1.08rem; }
-    .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; text-align: justify; text-justify: inter-word; }
+    .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; text-align: left; }
     .expertise-connection { margin-top: 17px; padding: 15px 19px; border-left: 3px solid var(--teal); background: #f2f8f7; border-radius: 0 11px 11px 0; }
     .expertise-connection strong { color: var(--ink); display: block; font-size: .91rem; margin-bottom: 4px; }
     .expertise-connection p { color: var(--muted); font-size: .92rem; line-height: 1.55; margin: 0; }
@@ -113,16 +113,9 @@
     .project-media.diagram { background: #fff; }
     .project-featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .4fr); grid-template-areas: "label label" "details preview"; align-items: center; gap: 13px 24px; }
     .project-featured .project-top { grid-area: label; margin-bottom: 0; }
-    .project-featured .project-media { grid-area: preview; height: auto; margin-bottom: 0; }
+    .project-featured .project-media { grid-area: preview; height: auto; max-height: 285px; margin-bottom: 0; }
     .project-featured-body { grid-area: details; }
     .project-featured-body p, .project-featured-body .result { text-align: left; }
-    .project-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(250px, .65fr) minmax(0, 1.35fr); grid-template-areas: "label label" "preview details"; align-items: start; gap: 13px 24px; }
-    .project-wide .project-top { grid-area: label; margin-bottom: 0; }
-    .project-wide .project-media { grid-area: preview; height: 200px; margin: 0; }
-    .project-wide-body { grid-area: details; min-width: 0; }
-    .project-wide-body .result { margin-bottom: 13px; }
-    .project-wide-body .tags { margin: 0 0 14px; padding-top: 0; }
-    .project-wide-body .project-links { padding-top: 12px; }
 
     .engagements { margin-top: 42px; }
     .engagements h3 { margin: 0 0 16px; font-size: 1.2rem; }
@@ -130,19 +123,19 @@
     .engagement-card { display: grid; grid-template-columns: 150px minmax(220px, .8fr) 1.2fr; align-items: center; gap: 20px; background: #fff; border: 1px solid var(--line); border-radius: 15px; padding: 22px 25px; }
     .engagement-card small { color: var(--teal); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
     .engagement-card h4 { margin: 0; font-size: 1.04rem; }
-    .engagement-card p { color: var(--muted); margin: 0; font-size: .92rem; text-align: justify; text-justify: inter-word; }
+    .engagement-card p { color: var(--muted); margin: 0; font-size: .92rem; text-align: left; }
     .primary-experience { grid-column: 1 / -1; }
     .role-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 18px; }
     .role-item { border-left: 3px solid var(--teal); padding: 2px 0 2px 15px; }
     .role-item h4 { margin: 0 0 3px; font-size: .98rem; }
     .role-item .meta { color: var(--teal); font-size: .8rem; font-weight: 750; margin-bottom: 7px; }
-    .role-item p { color: var(--muted); margin: 0; font-size: .9rem; text-align: justify; text-justify: inter-word; }
+    .role-item p { color: var(--muted); margin: 0; font-size: .9rem; text-align: left; }
     .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
     .type { color: var(--teal); background: var(--teal-soft); border-radius: 99px; padding: 4px 10px; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
     .project-latest { margin-left: auto; color: var(--teal); font-size: .74rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
     .project h3 { font-size: 1.22rem; line-height: 1.25; margin: 0 0 9px; }
-    .project p { color: var(--muted); margin: 0 0 15px; font-size: .94rem; text-align: justify; text-justify: inter-word; }
-    .result { border-left: 3px solid var(--teal); padding: 8px 0 8px 13px; margin: 2px 0 16px; color: #314659; font-size: .9rem; text-align: justify; text-justify: inter-word; }
+    .project p { color: var(--muted); margin: 0 0 15px; font-size: .94rem; text-align: left; }
+    .result { border-left: 3px solid var(--teal); padding: 8px 0 8px 13px; margin: 2px 0 16px; color: #314659; font-size: .9rem; text-align: left; }
     .tags { display: flex; flex-wrap: wrap; gap: 7px; margin: auto 0 18px; padding-top: 8px; }
     .tags span { color: #536475; background: #f1f4f6; border-radius: 6px; padding: 4px 8px; font-size: .75rem; }
     .project-links { display: flex; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--line); padding-top: 15px; }
@@ -154,7 +147,7 @@
     .credential.featured { grid-column: 1 / -1; }
     .credential small { color: var(--teal); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     .credential h3 { margin: 8px 0 5px; font-size: 1.05rem; }
-    .credential p { color: var(--muted); margin: 0; font-size: .92rem; text-align: justify; text-justify: inter-word; }
+    .credential p { color: var(--muted); margin: 0; font-size: .92rem; text-align: left; }
     .credential p + p { margin-top: 9px; }
     .credential a { color: var(--teal); font-size: .88rem; font-weight: 750; text-decoration: none; }
     .credential a:hover { text-decoration: underline; }
@@ -170,7 +163,7 @@
     .timeline-item { padding: 23px; border: 1px solid var(--line); border-radius: 15px; }
     .timeline-item h3 { margin: 0 0 5px; font-size: 1.05rem; }
     .timeline-item .meta { color: var(--teal); font-size: .82rem; font-weight: 750; margin-bottom: 9px; }
-    .timeline-item p { margin: 0; color: var(--muted); font-size: .93rem; text-align: justify; text-justify: inter-word; }
+    .timeline-item p { margin: 0; color: var(--muted); font-size: .93rem; text-align: left; }
     .contact { background: var(--navy); color: white; }
     .contact .section-intro { color: #c4d0d9; }
     .contact-row { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
@@ -199,9 +192,7 @@
       .skill-card:last-child { grid-column: auto; }
       .project-grid, .credentials-grid, .timeline, .engagement-grid, .role-list { grid-template-columns: 1fr; }
       .project-featured { grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "preview" "details"; }
-      .project-featured .project-media { width: min(100%, 220px); justify-self: center; }
-      .project-wide { grid-template-columns: 1fr; grid-template-areas: "label" "preview" "details"; }
-      .project-wide .project-media { width: min(100%, 370px); justify-self: center; height: 190px; }
+      .project-featured .project-media { width: min(100%, 320px); max-height: 260px; justify-self: center; }
 
       .credential .course-pair { grid-template-columns: 1fr; }
       .engagement-card { grid-template-columns: 1fr; gap: 7px; }
@@ -365,14 +356,16 @@
             <div class="project-links"><a href="projects/vitalnest-wellness/">View case study ↗</a><a href="projects/vitalnest-wellness/docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) ↗</a><a href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files ↗</a></div>
             </div>
           </article>
-          <article class="project">
+          <article class="project project-featured">
             <div class="project-top"><span class="type">Applied Framework · Strategy &amp; Communication</span><span aria-hidden="true">02</span></div>
             <img class="project-media diagram" width="3215" height="2821" src="projects/connecting-strategy-communication/corporate-reporting-workflow.png" alt="Corporate reporting workflow with information validation and release approval decisions" loading="lazy">
+            <div class="project-featured-body">
               <h3>Connecting Strategy, Communication &amp; Stakeholder Engagement</h3>
               <p>Developed an adaptable framework for translating organizational priorities into communication, stakeholder engagement and corporate reporting.</p>
               <div class="result"><strong>Key takeaway:</strong> Two process models show how to coordinate contributors, validate information and adjust communication based on audience feedback.</div>
               <div class="tags"><span>Strategic Communication</span><span>Stakeholder Analysis</span><span>Reporting</span><span>Process Modeling</span></div>
               <div class="project-links"><a href="projects/connecting-strategy-communication/">View project ↗</a><a href="projects/connecting-strategy-communication/executive-overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a><a href="https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement" target="_blank" rel="noopener">GitHub repository ↗</a></div>
+            </div>
           </article>
           <article class="project">
             <div class="project-top"><span class="type">IBM Business Analysis</span><span aria-hidden="true">03</span></div>
@@ -437,16 +430,14 @@
             <div class="tags"><span>SQL</span><span>CTEs</span><span>Funnel Analysis</span><span>Cohort Analysis</span></div>
             <div class="project-links"><a href="projects/mercadolibre/">View case study ↗</a><a href="https://github.com/rogarzag/mercadolibre-funnel-retention-analysis" target="_blank" rel="noopener">Project repository ↗</a><a href="https://docs.google.com/spreadsheets/d/1j0Ln3y3g58qErGPMvOTCVIhawGD_T5hNhAE8IP0xCd0/edit?usp=drive_link" target="_blank" rel="noopener">Analysis workbook ↗</a></div>
           </article>
-          <article class="project project-wide">
+          <article class="project">
             <div class="project-top"><span class="type">TripleTen · Data Analytics</span><span aria-hidden="true">10</span></div>
             <img class="project-media" src="assets/ab-landing-page-experiment.svg" alt="Comparison of conversion rates and average spending for Page A and Page B in a landing page A/B experiment" loading="lazy">
-            <div class="project-wide-body">
               <h3>A/B Landing Page — Experiment Analysis</h3>
             <p>Evaluated two landing page versions across 40,000 users, comparing conversion, spending and associations with traffic source and user type.</p>
             <div class="result"><strong>Key takeaway:</strong> Page B had higher conversion (15.96% vs. 12.57%) and spending among converted users. Traffic source's association with conversion was statistically significant but very weak.</div>
             <div class="tags"><span>Python</span><span>A/B Testing</span><span>Hypothesis Testing</span><span>Conversion Analysis</span></div>
             <div class="project-links"><a href="projects/ab-landing-page/">View case study ↗</a><a href="https://github.com/rogarzag/ab-landing-page-experiment" target="_blank" rel="noopener">Project repository ↗</a><a href="https://github.com/rogarzag/ab-landing-page-experiment/blob/main/ab_landing_page_experiment.ipynb" target="_blank" rel="noopener">Analysis notebook ↗</a></div>
-            </div>
           </article>
         </div>
         <p style="margin:22px 0 0;color:#617181;font-size:.9rem">More analytical work is available on <a href="https://github.com/rogarzag" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">GitHub ↗</a> and <a href="https://public.tableau.com/app/profile/rodrigo.garza.garcia" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">Tableau Public ↗</a>.</p>
