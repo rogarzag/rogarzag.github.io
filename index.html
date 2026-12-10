@@ -136,6 +136,14 @@
     .project-links { display: flex; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--line); padding-top: 15px; }
     .project-links a { color: var(--teal); font-size: .88rem; font-weight: 750; text-decoration: none; }
     .project-links a:hover { text-decoration: underline; }
+    .project-spotlight { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 18px; background: #e4f3f1; border: 1px solid #bfddda; border-radius: 14px; padding: 17px 23px; margin: 0 0 20px; }
+    .project-spotlight .spotlight-eyebrow { display: block; color: #087e83; font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; margin-bottom: 3px; }
+    .project-spotlight strong { display: block; font-size: 1.05rem; line-height: 1.35; color: #172638; }
+    .project-spotlight p { font-size: .87rem; color: #526475; margin: 4px 0 0; line-height: 1.42; }
+    .project-spotlight a { color: #087e83; font-size: .9rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
+    .project-spotlight a:hover { text-decoration: underline; }
+    @media (max-width: 760px) { .project-spotlight { grid-template-columns: 1fr; gap: 7px; padding: 16px; } .project-spotlight a { white-space: normal; } }
+
     .credentials-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
     .credential { border: 1px solid var(--line); border-radius: 15px; padding: 23px; background: white; }
     .credential.featured { grid-column: 1 / -1; }
@@ -291,7 +299,15 @@
         <div class="section-head">
           <div class="kicker">03 / Selected Projects</div>
           <h2>From process models to business performance.</h2>
-          <p class="section-intro">Selected work in process analysis, data exploration, performance measurement, and decision-oriented reporting.</p>
+          <p class="section-intro">Selected work in Business Analysis, stakeholder engagement, process modeling, performance measurement, and decision-oriented reporting.</p>
+        </div>
+        <div class="project-spotlight" aria-label="Recently added Business Analysis project">
+          <div>
+            <span class="spotlight-eyebrow">Latest IBM Business Analysis case study</span>
+            <strong>VitalNest Wellness — Website Relaunch</strong>
+            <p>Four linked deliverables: stakeholder analysis, requirements traceability, communication planning, and risk assessment.</p>
+          </div>
+          <a href="projects/vitalnest-wellness/" aria-label="Explore VitalNest Wellness case study">Explore case study ↗</a>
         </div>
         <div class="project-grid">
           <article class="project project-featured">
