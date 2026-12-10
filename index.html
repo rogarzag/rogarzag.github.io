@@ -113,6 +113,14 @@
     .project-featured .project-media { grid-area: preview; height: auto; margin-bottom: 0; }
     .project-featured-body { grid-area: details; }
     .project-featured-body p, .project-featured-body .result { text-align: left; }
+    .project-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(250px, .65fr) minmax(0, 1.35fr); grid-template-areas: "label label" "preview details"; align-items: start; gap: 13px 24px; }
+    .project-wide .project-top { grid-area: label; margin-bottom: 0; }
+    .project-wide .project-media { grid-area: preview; height: 200px; margin: 0; }
+    .project-wide-body { grid-area: details; min-width: 0; }
+    .project-wide-body .result { margin-bottom: 13px; }
+    .project-wide-body .tags { margin: 0 0 14px; padding-top: 0; }
+    .project-wide-body .project-links { padding-top: 12px; }
+
     .engagements { margin-top: 42px; }
     .engagements h3 { margin: 0 0 16px; font-size: 1.2rem; }
     .engagement-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
@@ -128,6 +136,7 @@
     .role-item p { color: var(--muted); margin: 0; font-size: .9rem; text-align: justify; text-justify: inter-word; }
     .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
     .type { color: var(--teal); background: var(--teal-soft); border-radius: 99px; padding: 4px 10px; font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+    .project-latest { margin-left: auto; color: var(--teal); font-size: .74rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
     .project h3 { font-size: 1.22rem; line-height: 1.25; margin: 0 0 9px; }
     .project p { color: var(--muted); margin: 0 0 15px; font-size: .94rem; text-align: justify; text-justify: inter-word; }
     .result { border-left: 3px solid var(--teal); padding: 8px 0 8px 13px; margin: 2px 0 16px; color: #314659; font-size: .9rem; text-align: justify; text-justify: inter-word; }
@@ -188,6 +197,9 @@
       .project-grid, .credentials-grid, .timeline, .engagement-grid, .role-list { grid-template-columns: 1fr; }
       .project-featured { grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "preview" "details"; }
       .project-featured .project-media { width: min(100%, 220px); justify-self: center; }
+      .project-wide { grid-template-columns: 1fr; grid-template-areas: "label" "preview" "details"; }
+      .project-wide .project-media { width: min(100%, 370px); justify-self: center; height: 190px; }
+
       .credential .course-pair { grid-template-columns: 1fr; }
       .engagement-card { grid-template-columns: 1fr; gap: 7px; }
       .primary-experience { grid-column: auto; }
@@ -296,7 +308,7 @@
         </div>
         <div class="project-grid">
           <article class="project project-featured">
-            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">01</span></div>
+            <div class="project-top"><span class="type">IBM Business Analysis</span><span class="project-latest">Latest Project</span><span aria-hidden="true">01</span></div>
             <img class="project-media diagram" src="projects/vitalnest-wellness/cover.svg" alt="Four Business Analysis deliverables for the VitalNest Wellness website relaunch" loading="lazy">
             <div class="project-featured-body">
               <h3>VitalNest Wellness — Project and Stakeholder Management</h3>
@@ -316,7 +328,7 @@
               <div class="project-links"><a href="projects/connecting-strategy-communication/">View project ↗</a><a href="projects/connecting-strategy-communication/executive-overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a><a href="https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement" target="_blank" rel="noopener">GitHub repository ↗</a></div>
           </article>
           <article class="project">
-            <div class="project-top"><span class="type">IBM Business Analysis · Academic Case</span><span aria-hidden="true">03</span></div>
+            <div class="project-top"><span class="type">IBM Business Analysis</span><span aria-hidden="true">03</span></div>
             <img class="project-media diagram" src="projects/mobi-e-rides/erd.png" alt="Mobi-e-rides entity relationship diagram linking Customer, Bike and Rental" loading="lazy">
             <h3>Mobi-e-rides — End-to-End Business Analysis</h3>
             <p>Developed an end-to-end business analysis case for a proposed bicycle and e-bike rental platform, translating stakeholder needs into prioritized requirements, traceability and solution models.</p>
@@ -378,14 +390,16 @@
             <div class="tags"><span>SQL</span><span>CTEs</span><span>Funnel Analysis</span><span>Cohort Analysis</span></div>
             <div class="project-links"><a href="projects/mercadolibre/">View case study ↗</a><a href="https://github.com/rogarzag/mercadolibre-funnel-retention-analysis" target="_blank" rel="noopener">Project repository ↗</a><a href="https://docs.google.com/spreadsheets/d/1j0Ln3y3g58qErGPMvOTCVIhawGD_T5hNhAE8IP0xCd0/edit?usp=drive_link" target="_blank" rel="noopener">Analysis workbook ↗</a></div>
           </article>
-          <article class="project">
+          <article class="project project-wide">
             <div class="project-top"><span class="type">TripleTen · Data Analytics</span><span aria-hidden="true">10</span></div>
             <img class="project-media" src="assets/ab-landing-page-experiment.svg" alt="Comparison of conversion rates and average spending for Page A and Page B in a landing page A/B experiment" loading="lazy">
-            <h3>A/B Landing Page — Experiment Analysis</h3>
+            <div class="project-wide-body">
+              <h3>A/B Landing Page — Experiment Analysis</h3>
             <p>Evaluated two landing page versions across 40,000 users, comparing conversion, spending and associations with traffic source and user type.</p>
             <div class="result"><strong>Key takeaway:</strong> Page B had higher conversion (15.96% vs. 12.57%) and spending among converted users. Traffic source's association with conversion was statistically significant but very weak.</div>
             <div class="tags"><span>Python</span><span>A/B Testing</span><span>Hypothesis Testing</span><span>Conversion Analysis</span></div>
             <div class="project-links"><a href="projects/ab-landing-page/">View case study ↗</a><a href="https://github.com/rogarzag/ab-landing-page-experiment" target="_blank" rel="noopener">Project repository ↗</a><a href="https://github.com/rogarzag/ab-landing-page-experiment/blob/main/ab_landing_page_experiment.ipynb" target="_blank" rel="noopener">Analysis notebook ↗</a></div>
+            </div>
           </article>
         </div>
         <p style="margin:22px 0 0;color:#617181;font-size:.9rem">More analytical work is available on <a href="https://github.com/rogarzag" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">GitHub ↗</a> and <a href="https://public.tableau.com/app/profile/rodrigo.garza.garcia" target="_blank" rel="noopener" style="color:#087e83;font-weight:700">Tableau Public ↗</a>.</p>
