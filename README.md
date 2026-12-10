@@ -18,7 +18,7 @@ The homepage is organized into **About**, **Expertise**, **Projects**, **Publica
 
 | Area | Project | Focus |
 |---|---|---|
-| Business Analysis | [VitalNest Wellness — Website Relaunch](https://rogarzag.github.io/projects/vitalnest-wellness/) | Stakeholders, traceability, communications, and risk planning |
+| Business Analysis | [VitalNest Wellness — Project and Stakeholder Management](https://rogarzag.github.io/projects/vitalnest-wellness/) | Stakeholders, traceability, communications, and risk planning |
 | Business Analysis | [Mobi-e-rides](https://rogarzag.github.io/projects/mobi-e-rides/) | Requirements, use cases, data and process models |
 | Business Analysis | [QuickService Delivery](https://rogarzag.github.io/projects/quickservice-delivery/) | Order management process mapping |
 | Business Analysis | [News Channel Program](https://rogarzag.github.io/projects/news-channel-program/) | UML use case modeling |
@@ -29,9 +29,9 @@ The homepage is organized into **About**, **Expertise**, **Projects**, **Publica
 | Data Analytics | [MercadoLibre](https://rogarzag.github.io/projects/mercadolibre/) | Funnel and retention analysis |
 | Data Analytics | [A/B Landing Page](https://rogarzag.github.io/projects/ab-landing-page/) | Conversion experiment analysis |
 
-## VitalNest Wellness — Website Relaunch
+## VitalNest Wellness — Project and Stakeholder Management
 
-A focused academic Business Analysis case study applying four planning instruments to a fictional e-commerce website relaunch:
+A focused academic case study applying project and stakeholder management methods through four planning instruments for a fictional e-commerce website relaunch:
 
 - [Stakeholder Register (PDF)](projects/vitalnest-wellness/docs/01_VitalNest_Stakeholder_Register.pdf)
 - [Requirements Traceability Matrix (PDF)](projects/vitalnest-wellness/docs/02_VitalNest_Requirements_Traceability.pdf)
