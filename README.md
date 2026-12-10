@@ -8,21 +8,21 @@
 
 ## Website Overview
 
-This repository contains my professional website and the public presentation files for selected projects in Business Analysis, strategic communication, and data analytics. The main website provides a concise professional profile; individual project pages explain the business problem, work performed, and relevant deliverables.
+This repository contains my professional website and the public presentation files for selected projects in Business Analysis, strategic communication, and data analytics. The main website emphasizes professional experience and practical value for organizations and consulting teams, while project pages document academic and applied work without claiming unsupported implementation results.
 
 ## Website Sections
 
-The homepage is organized into **About**, **Expertise**, **Projects**, **Publications**, **Experience**, **Education**, and **Contact**. Project pages are located under the `projects/` directory and use the same visual style as the main site.
+The homepage is organized into **About**, **Expertise**, **Professional Experience**, **Projects**, **Publications**, **Education**, and **Contact**. Project pages are located under the `projects/` directory and use the same visual style as the main site.
 
 ## Selected Projects
 
 | Area | Project | Focus |
 |---|---|---|
 | Business Analysis | [VitalNest Wellness — Project and Stakeholder Management](https://rogarzag.github.io/projects/vitalnest-wellness/) | **Latest project** · Stakeholders, traceability, communications, and risk planning |
+| Strategic Communication | [Connecting Strategy, Communication & Stakeholder Engagement](https://rogarzag.github.io/projects/connecting-strategy-communication/) | Reporting and communication workflows |
 | Business Analysis | [Mobi-e-rides](https://rogarzag.github.io/projects/mobi-e-rides/) | Requirements, use cases, data and process models |
 | Business Analysis | [QuickService Delivery](https://rogarzag.github.io/projects/quickservice-delivery/) | Order management process mapping |
 | Business Analysis | [News Channel Program](https://rogarzag.github.io/projects/news-channel-program/) | UML use case modeling |
-| Strategic Communication | [Connecting Strategy, Communication & Stakeholder Engagement](https://rogarzag.github.io/projects/connecting-strategy-communication/) | Reporting and communication workflows |
 | Data Analytics | [RappiPlus](https://rogarzag.github.io/projects/rappiplus/) | Business performance, conversion, retention, and experimentation |
 | Data Analytics | [Andes Capital](https://rogarzag.github.io/projects/andes-capital/) | Real estate sales analysis |
 | Data Analytics | [Andes Retail](https://rogarzag.github.io/projects/andes-retail/) | Commercial performance analysis |
