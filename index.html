@@ -103,7 +103,7 @@
     .skill-card.skill-core { grid-column: 1 / -1; border-left: 3px solid var(--teal); }
     .skill-card .num { color: var(--teal); font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
     .skill-card h3 { margin: 8px 0 7px; font-size: 1.08rem; }
-    .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; text-align: left; }
+    .skill-card p { margin: 0; color: var(--muted); font-size: .93rem; text-align: justify; text-justify: inter-word; hyphens: auto; }
     .expertise-connection {
       display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 1.5fr);
       gap: 30px; align-items: start; margin-top: 24px; padding: 30px 34px;
@@ -237,6 +237,7 @@
       .project-grid, .credentials-grid, .timeline, .engagement-grid, .role-list { grid-template-columns: 1fr; }
       .hero-copy,
       #about .about-grid > article.panel p,
+      .skill-card p,
       #experience .primary-experience .role-item p { text-align: left; hyphens: none; }
       .publication-list { grid-template-columns: 1fr; }
       .project-featured { grid-template-columns: minmax(0, 1fr); grid-template-areas: "label" "preview" "details"; }
@@ -333,7 +334,7 @@
           <p class="section-intro">A foundation in public and international affairs and strategic management, strengthened by applied business analysis, project management, and data analytics.</p>
         </div>
         <div class="skills">
-          <article class="skill-card skill-core"><div class="num">01 · CORE EXPERTISE</div><h3>Public &amp; International Affairs</h3><p>My professional experience centers on foreign policy, public policy, government and legislative relations, international cooperation, and strategic management. I have coordinated institutional priorities, performance monitoring, executive reporting, accountability, and stakeholder relationships across government departments and agencies, including geopolitical and national security-related analysis. Training in corporate communication and an applied strategic communication framework extend this experience to audience-focused messaging, reporting workflows, and corporate reputation concepts.</p></article>
+          <article class="skill-card skill-core"><div class="num">01 · CORE EXPERTISE</div><h3>Public &amp; International Affairs</h3><p>My experience spans foreign policy, public policy, government and legislative relations, international cooperation, and strategic management. I have coordinated institutional priorities, performance oversight, executive reporting, accountability, and stakeholder relationships across government areas and agencies, including work related to geopolitical and national security matters. Training in corporate communication complements this background with audience-focused messaging and coordinated reporting.</p></article>
           <article class="skill-card"><div class="num">02 · COMPLEMENTARY CAPABILITIES</div><h3>Business Analysis &amp; Project Management</h3><p>Through academic and portfolio projects, I apply stakeholder engagement, requirements elicitation, prioritization and traceability, process modeling, project planning, communication and risk management. My training also covers RACI matrices, agile methods, user stories, use cases, gap analysis, and solution evaluation.</p></article>
           <article class="skill-card"><div class="num">03 · CROSS-FUNCTIONAL CAPABILITIES</div><h3>Data Analytics</h3><p>I use data analysis as a complementary capability to evaluate performance and support decisions. Applied projects cover data quality, KPI analysis, visualization, statistical testing, conversion and retention analysis, and evidence-based recommendations using SQL, Python, spreadsheets, and Tableau.</p></article>
         </div>
