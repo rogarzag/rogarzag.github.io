@@ -119,11 +119,12 @@
     .connection-focus { display: flex; flex-wrap: wrap; gap: 10px 17px; margin-top: 19px; padding-top: 15px; border-top: 1px solid rgba(255, 255, 255, .16); }
     .connection-focus span { color: #bfe3e2; font-size: .8rem; font-weight: 650; }
     .projects { background: #edf2f3; }
-    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .project { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 25px; display: flex; flex-direction: column; min-height: 100%; box-shadow: 0 10px 30px rgba(20,39,56,.045); }
     .project-media { display: block; width: 100%; height: 190px; object-fit: contain; background: #f5f8f9; border: 1px solid var(--line); border-radius: 12px; margin: 0 0 17px; }
+    #projects .project:not(.project-featured) .project-media { height: clamp(145px, 24vw, 190px); }
     .project-media.diagram { background: #fff; }
-    .project-featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .4fr); grid-template-areas: "label label" "details preview"; align-items: center; gap: 13px 24px; }
+    .project-featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .63fr); grid-template-areas: "label label" "details preview"; align-items: center; gap: 13px 24px; }
     .project-featured .project-top { grid-area: label; margin-bottom: 0; }
     .project-featured .project-media { grid-area: preview; height: auto; max-height: 285px; margin-bottom: 0; }
     .project-featured-body { grid-area: details; }
@@ -415,27 +416,23 @@
               <div class="project-links"><a href="projects/public-affairs-market-entry/">View framework ↗</a><a href="projects/public-affairs-market-entry/docs/public-affairs-market-entry.pdf" target="_blank" rel="noopener">Executive slides (PDF) ↗</a><a href="https://github.com/rogarzag/public-international-affairs-market-entry" target="_blank" rel="noopener">GitHub repository ↗</a></div>
             </div>
           </article>
-          <article class="project project-featured">
+          <article class="project">
             <div class="project-top"><span class="type">Applied Framework · Strategy &amp; Communication</span><span aria-hidden="true">02</span></div>
             <img class="project-media diagram" width="3215" height="2821" src="projects/connecting-strategy-communication/corporate-reporting-workflow.png" alt="Corporate reporting workflow with information validation and release approval decisions" loading="lazy">
-            <div class="project-featured-body">
-              <h3>Connecting Strategy, Communication &amp; Stakeholder Engagement</h3>
-              <p>Developed an adaptable framework for translating organizational priorities into communication, stakeholder engagement and corporate reporting.</p>
-              <div class="result"><strong>Key takeaway:</strong> Two process models show how to coordinate contributors, validate information and adjust communication based on audience feedback.</div>
-              <div class="tags"><span>Strategic Communication</span><span>Stakeholder Analysis</span><span>Reporting</span><span>Process Modeling</span></div>
-              <div class="project-links"><a href="projects/connecting-strategy-communication/">View project ↗</a><a href="projects/connecting-strategy-communication/executive-overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a><a href="https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement" target="_blank" rel="noopener">GitHub repository ↗</a></div>
-            </div>
+            <h3>Connecting Strategy, Communication &amp; Stakeholder Engagement</h3>
+            <p>Developed an adaptable framework for translating organizational priorities into communication, stakeholder engagement and corporate reporting.</p>
+            <div class="result"><strong>Key takeaway:</strong> Two process models show how to coordinate contributors, validate information and adjust communication based on audience feedback.</div>
+            <div class="tags"><span>Strategic Communication</span><span>Stakeholder Analysis</span><span>Reporting</span><span>Process Modeling</span></div>
+            <div class="project-links"><a href="projects/connecting-strategy-communication/">View project ↗</a><a href="projects/connecting-strategy-communication/executive-overview.pdf" target="_blank" rel="noopener">Executive overview (PDF) ↗</a><a href="https://github.com/rogarzag/connecting-strategy-communication-stakeholder-engagement" target="_blank" rel="noopener">GitHub repository ↗</a></div>
           </article>
-          <article class="project project-featured">
+          <article class="project">
             <div class="project-top"><span class="type">IBM Business Analysis</span><span aria-hidden="true">03</span></div>
             <img class="project-media diagram" src="projects/vitalnest-wellness/cover.svg" alt="Four Business Analysis deliverables for the VitalNest Wellness website relaunch" loading="lazy">
-            <div class="project-featured-body">
-              <h3>VitalNest Wellness — Project and Stakeholder Management</h3>
+            <h3>VitalNest Wellness — Project and Stakeholder Management</h3>
             <p>Applied project and stakeholder management methods to a proposed website relaunch, connecting stakeholder needs, requirements, communications and risk responses with business objectives.</p>
             <div class="result"><strong>Key takeaway:</strong> Four connected planning documents show how six stakeholder roles, eight requirements, eleven communication activities, and seven potential risks can be organized before implementation.</div>
             <div class="tags"><span>Stakeholder Engagement</span><span>Requirements Traceability</span><span>Communication Planning</span><span>Risk Assessment</span></div>
             <div class="project-links"><a href="projects/vitalnest-wellness/">View case study ↗</a><a href="projects/vitalnest-wellness/docs/00_VitalNest_Project_Overview.pdf" target="_blank" rel="noopener">Project overview (PDF) ↗</a><a href="https://github.com/rogarzag/rogarzag.github.io/tree/main/projects/vitalnest-wellness" target="_blank" rel="noopener">GitHub project files ↗</a></div>
-            </div>
           </article>
           <article class="project">
             <div class="project-top"><span class="type">IBM Business Analysis</span><span aria-hidden="true">04</span></div>
